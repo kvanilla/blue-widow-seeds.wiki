@@ -1,0 +1,2 @@
+Welcome to the blue widow seeds wiki!
+This page is dedicated to help buyers who have found the [blue widow seeds at Sticky Seeds](https://www.stickyseeds.co.uk/buy-cannabis-seeds/feminized/blue-widow).
